@@ -1,0 +1,404 @@
+<!-- ===================== inventory.html ===================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vehicle Inventory — Flingit Autos | Foreign Used Cars Lagos</title>
+  <meta name="description" content="Browse our current inventory of verified foreign used vehicles. Toyota, Lexus, Mercedes-Benz, BMW, Honda and more. Akoka, Yaba, Lagos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="custom.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== Navbar ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-text">Flingit</span><span class="brand-accent">Autos</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="inventory.html">Inventory</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-gold btn-sm" href="https://wa.me/2348123456789?text=Hello%20Flingit%20Autos%2C%20I%27d%20like%20to%20enquire%20about%20a%20vehicle." target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp me-1"></i>WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ========== Page Header ========== -->
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-header-title">Our Current Inventory</h1>
+        <p class="page-header-sub">Every vehicle below has been independently inspected and verified. Tap any vehicle for full details.</p>
+      </div>
+    </section>
+
+    <!-- ========== Filters + Grid ========== -->
+    <section class="section bg-cream">
+      <div class="container">
+
+        <!-- Filters -->
+        <div class="inventory-filters" id="inventoryFilters">
+          <div class="row g-3">
+            <div class="col-6 col-md-3">
+              <label for="filterBrand" class="form-label visually-hidden">Brand</label>
+              <select class="form-select" id="filterBrand" aria-label="Filter by brand">
+                <option value="all" selected>All Brands</option>
+                <option value="toyota">Toyota</option>
+                <option value="lexus">Lexus</option>
+                <option value="mercedes">Mercedes-Benz</option>
+                <option value="bmw">BMW</option>
+                <option value="honda">Honda</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-3">
+              <label for="filterPrice" class="form-label visually-hidden">Price Range</label>
+              <select class="form-select" id="filterPrice" aria-label="Filter by price range">
+                <option value="all" selected>All Prices</option>
+                <option value="0-10000000">Under ₦10M</option>
+                <option value="10000000-15000000">₦10M – ₦15M</option>
+                <option value="15000000-20000000">₦15M – ₦20M</option>
+                <option value="20000000-30000000">₦20M – ₦30M</option>
+                <option value="30000000-999999999">Above ₦30M</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-3">
+              <label for="filterYear" class="form-label visually-hidden">Year</label>
+              <select class="form-select" id="filterYear" aria-label="Filter by year">
+                <option value="all" selected>All Years</option>
+                <option value="2021">2021</option>
+                <option value="2020">2020</option>
+                <option value="2019">2019</option>
+                <option value="2018">2018</option>
+                <option value="2017">2017</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-3">
+              <label for="filterTrans" class="form-label visually-hidden">Transmission</label>
+              <select class="form-select" id="filterTrans" aria-label="Filter by transmission">
+                <option value="all" selected>All Transmissions</option>
+                <option value="automatic">Automatic</option>
+                <option value="manual">Manual</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vehicle Grid -->
+        <div class="row g-4 mt-2" id="vehicleGrid">
+
+          <!-- Vehicle 1 -->
+          <div class="col-md-6 col-lg-4 vehicle-item" data-brand="toyota" data-price="12500000" data-year="2018" data-transmission="automatic">
+            <article class="vehicle-card">
+              <div class="vehicle-card-img">
+                <img src="https://placehold.co/600x400/222222/B89B5E?text=Camry+2018" alt="2018 Toyota Camry XSE foreign used at Flingit Autos" loading="lazy" width="600" height="400">
+                <div class="vehicle-card-overlay">
+                  <ul class="quick-specs">
+                    <li><i class="bi bi-speedometer2"></i> 78,000 km</li>
+                    <li><i class="bi bi-gear-wide-connected"></i> Automatic</li>
+                    <li><i class="bi bi-fuel-pump"></i> Petrol</li>
+                  </ul>
+                  <a href="product.html" class="btn btn-gold btn-sm w-100">View Full Details</a>
+                </div>
+                <span class="vehicle-badge"><i class="bi bi-patch-check-fill"></i> Verified</span>
+              </div>
+              <div class="vehicle-card-body">
+                <h2 class="vehicle-card-title">2018 Toyota Camry XSE</h2>
+                <p class="vehicle-card-meta">Automatic · 78,000 km</p>
+                <p class="vehicle-card-price">₦12,500,000</p>
+                <div class="verified-checks">
+                  <span><i class="bi bi-check-lg"></i> Verified Condition</span>
+                  <span><i class="bi bi-check-lg"></i> Inspected</span>
+                  <span><i class="bi bi-check-lg"></i> Docs Confirmed</span>
+                </div>
+                <a href="product.html" class="btn btn-outline-dark btn-sm w-100 mt-3">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Vehicle 2 -->
+          <div class="col-md-6 col-lg-4 vehicle-item" data-brand="lexus" data-price="22000000" data-year="2019" data-transmission="automatic">
+            <article class="vehicle-card">
+              <div class="vehicle-card-img">
+                <img src="https://placehold.co/600x400/222222/B89B5E?text=Lexus+RX+350" alt="2019 Lexus RX 350 foreign used at Flingit Autos" loading="lazy" width="600" height="400">
+                <div class="vehicle-card-overlay">
+                  <ul class="quick-specs">
+                    <li><i class="bi bi-speedometer2"></i> 65,000 km</li>
+                    <li><i class="bi bi-gear-wide-connected"></i> Automatic</li>
+                    <li><i class="bi bi-fuel-pump"></i> Petrol</li>
+                  </ul>
+                  <a href="product.html" class="btn btn-gold btn-sm w-100">View Full Details</a>
+                </div>
+                <span class="vehicle-badge"><i class="bi bi-patch-check-fill"></i> Verified</span>
+              </div>
+              <div class="vehicle-card-body">
+                <h2 class="vehicle-card-title">2019 Lexus RX 350</h2>
+                <p class="vehicle-card-meta">Automatic · 65,000 km</p>
+                <p class="vehicle-card-price">₦22,000,000</p>
+                <div class="verified-checks">
+                  <span><i class="bi bi-check-lg"></i> Verified Condition</span>
+                  <span><i class="bi bi-check-lg"></i> Inspected</span>
+                  <span><i class="bi bi-check-lg"></i> Docs Confirmed</span>
+                </div>
+                <a href="product.html" class="btn btn-outline-dark btn-sm w-100 mt-3">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Vehicle 3 -->
+          <div class="col-md-6 col-lg-4 vehicle-item" data-brand="mercedes" data-price="28000000" data-year="2020" data-transmission="automatic">
+            <article class="vehicle-card">
+              <div class="vehicle-card-img">
+                <img src="https://placehold.co/600x400/222222/B89B5E?text=Benz+C300" alt="2020 Mercedes-Benz C300 foreign used at Flingit Autos" loading="lazy" width="600" height="400">
+                <div class="vehicle-card-overlay">
+                  <ul class="quick-specs">
+                    <li><i class="bi bi-speedometer2"></i> 52,000 km</li>
+                    <li><i class="bi bi-gear-wide-connected"></i> Automatic</li>
+                    <li><i class="bi bi-fuel-pump"></i> Petrol</li>
+                  </ul>
+                  <a href="product.html" class="btn btn-gold btn-sm w-100">View Full Details</a>
+                </div>
+                <span class="vehicle-badge"><i class="bi bi-patch-check-fill"></i> Verified</span>
+              </div>
+              <div class="vehicle-card-body">
+                <h2 class="vehicle-card-title">2020 Mercedes-Benz C300</h2>
+                <p class="vehicle-card-meta">Automatic · 52,000 km</p>
+                <p class="vehicle-card-price">₦28,000,000</p>
+                <div class="verified-checks">
+                  <span><i class="bi bi-check-lg"></i> Verified Condition</span>
+                  <span><i class="bi bi-check-lg"></i> Inspected</span>
+                  <span><i class="bi bi-check-lg"></i> Docs Confirmed</span>
+                </div>
+                <a href="product.html" class="btn btn-outline-dark btn-sm w-100 mt-3">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Vehicle 4 -->
+          <div class="col-md-6 col-lg-4 vehicle-item" data-brand="honda" data-price="9800000" data-year="2017" data-transmission="automatic">
+            <article class="vehicle-card">
+              <div class="vehicle-card-img">
+                <img src="https://placehold.co/600x400/222222/B89B5E?text=Accord+2017" alt="2017 Honda Accord Sport foreign used at Flingit Autos" loading="lazy" width="600" height="400">
+                <div class="vehicle-card-overlay">
+                  <ul class="quick-specs">
+                    <li><i class="bi bi-speedometer2"></i> 85,000 km</li>
+                    <li><i class="bi bi-gear-wide-connected"></i> Automatic</li>
+                    <li><i class="bi bi-fuel-pump"></i> Petrol</li>
+                  </ul>
+                  <a href="product.html" class="btn btn-gold btn-sm w-100">View Full Details</a>
+                </div>
+                <span class="vehicle-badge"><i class="bi bi-patch-check-fill"></i> Verified</span>
+              </div>
+              <div class="vehicle-card-body">
+                <h2 class="vehicle-card-title">2017 Honda Accord Sport</h2>
+                <p class="vehicle-card-meta">Automatic · 85,000 km</p>
+                <p class="vehicle-card-price">₦9,800,000</p>
+                <div class="verified-checks">
+                  <span><i class="bi bi-check-lg"></i> Verified Condition</span>
+                  <span><i class="bi bi-check-lg"></i> Inspected</span>
+                  <span><i class="bi bi-check-lg"></i> Docs Confirmed</span>
+                </div>
+                <a href="product.html" class="btn btn-outline-dark btn-sm w-100 mt-3">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Vehicle 5 -->
+          <div class="col-md-6 col-lg-4 vehicle-item" data-brand="bmw" data-price="19500000" data-year="2019" data-transmission="automatic">
+            <article class="vehicle-card">
+              <div class="vehicle-card-img">
+                <img src="https://placehold.co/600x400/222222/B89B5E?text=BMW+X3" alt="2019 BMW X3 xDrive30i foreign used at Flingit Autos" loading="lazy" width="600" height="400">
+                <div class="vehicle-card-overlay">
+                  <ul class="quick-specs">
+                    <li><i class="bi bi-speedometer2"></i> 58,000 km</li>
+                    <li><i class="bi bi-gear-wide-connected"></i> Automatic</li>
+                    <li><i class="bi bi-fuel-pump"></i> Petrol</li>
+                  </ul>
+                  <a href="product.html" class="btn btn-gold btn-sm w-100">View Full Details</a>
+                </div>
+                <span class="vehicle-badge"><i class="bi bi-patch-check-fill"></i> Verified</span>
+              </div>
+              <div class="vehicle-card-body">
+                <h2 class="vehicle-card-title">2019 BMW X3 xDrive30i</h2>
+                <p class="vehicle-card-meta">Automatic · 58,000 km</p>
+                <p class="vehicle-card-price">₦19,500,000</p>
+                <div class="verified-checks">
+                  <span><i class="bi bi-check-lg"></i> Verified Condition</span>
+                  <span><i class="bi bi-check-lg"></i> Inspected</span>
+                  <span><i class="bi bi-check-lg"></i> Docs Confirmed</span>
+                </div>
+                <a href="product.html" class="btn btn-outline-dark btn-sm w-100 mt-3">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Vehicle 6 -->
+          <div class="col-md-6 col-lg-4 vehicle-item" data-brand="toyota" data-price="25000000" data-year="2020" data-transmission="automatic">
+            <article class="vehicle-card">
+              <div class="vehicle-card-img">
+                <img src="https://placehold.co/600x400/222222/B89B5E?text=Highlander+2020" alt="2020 Toyota Highlander XLE foreign used at Flingit Autos" loading="lazy" width="600" height="400">
+                <div class="vehicle-card-overlay">
+                  <ul class="quick-specs">
+                    <li><i class="bi bi-speedometer2"></i> 45,000 km</li>
+                    <li><i class="bi bi-gear-wide-connected"></i> Automatic</li>
+                    <li><i class="bi bi-fuel-pump"></i> Petrol</li>
+                  </ul>
+                  <a href="product.html" class="btn btn-gold btn-sm w-100">View Full Details</a>
+                </div>
+                <span class="vehicle-badge"><i class="bi bi-patch-check-fill"></i> Verified</span>
+              </div>
+              <div class="vehicle-card-body">
+                <h2 class="vehicle-card-title">2020 Toyota Highlander XLE</h2>
+                <p class="vehicle-card-meta">Automatic · 45,000 km</p>
+                <p class="vehicle-card-price">₦25,000,000</p>
+                <div class="verified-checks">
+                  <span><i class="bi bi-check-lg"></i> Verified Condition</span>
+                  <span><i class="bi bi-check-lg"></i> Inspected</span>
+                  <span><i class="bi bi-check-lg"></i> Docs Confirmed</span>
+                </div>
+                <a href="product.html" class="btn btn-outline-dark btn-sm w-100 mt-3">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Vehicle 7 -->
+          <div class="col-md-6 col-lg-4 vehicle-item" data-brand="lexus" data-price="26500000" data-year="2021" data-transmission="automatic">
+            <article class="vehicle-card">
+              <div class="vehicle-card-img">
+                <img src="https://placehold.co/600x400/222222/B89B5E?text=Lexus+ES+350" alt="2021 Lexus ES 350 foreign used at Flingit Autos" loading="lazy" width="600" height="400">
+                <div class="vehicle-card-overlay">
+                  <ul class="quick-specs">
+                    <li><i class="bi bi-speedometer2"></i> 32,000 km</li>
+                    <li><i class="bi bi-gear-wide-connected"></i> Automatic</li>
+                    <li><i class="bi bi-fuel-pump"></i> Petrol</li>
+                  </ul>
+                  <a href="product.html" class="btn btn-gold btn-sm w-100">View Full Details</a>
+                </div>
+                <span class="vehicle-badge"><i class="bi bi-patch-check-fill"></i> Verified</span>
+              </div>
+              <div class="vehicle-card-body">
+                <h2 class="vehicle-card-title">2021 Lexus ES 350</h2>
+                <p class="vehicle-card-meta">Automatic · 32,000 km</p>
+                <p class="vehicle-card-price">₦26,500,000</p>
+                <div class="verified-checks">
+                  <span><i class="bi bi-check-lg"></i> Verified Condition</span>
+                  <span><i class="bi bi-check-lg"></i> Inspected</span>
+                  <span><i class="bi bi-check-lg"></i> Docs Confirmed</span>
+                </div>
+                <a href="product.html" class="btn btn-outline-dark btn-sm w-100 mt-3">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Vehicle 8 -->
+          <div class="col-md-6 col-lg-4 vehicle-item" data-brand="mercedes" data-price="18000000" data-year="2018" data-transmission="automatic">
+            <article class="vehicle-card">
+              <div class="vehicle-card-img">
+                <img src="https://placehold.co/600x400/222222/B89B5E?text=GLE+350" alt="2018 Mercedes-Benz GLE 350 foreign used at Flingit Autos" loading="lazy" width="600" height="400">
+                <div class="vehicle-card-overlay">
+                  <ul class="quick-specs">
+                    <li><i class="bi bi-speedometer2"></i> 72,000 km</li>
+                    <li><i class="bi bi-gear-wide-connected"></i> Automatic</li>
+                    <li><i class="bi bi-fuel-pump"></i> Petrol</li>
+                  </ul>
+                  <a href="product.html" class="btn btn-gold btn-sm w-100">View Full Details</a>
+                </div>
+                <span class="vehicle-badge"><i class="bi bi-patch-check-fill"></i> Verified</span>
+              </div>
+              <div class="vehicle-card-body">
+                <h2 class="vehicle-card-title">2018 Mercedes-Benz GLE 350</h2>
+                <p class="vehicle-card-meta">Automatic · 72,000 km</p>
+                <p class="vehicle-card-price">₦18,000,000</p>
+                <div class="verified-checks">
+                  <span><i class="bi bi-check-lg"></i> Verified Condition</span>
+                  <span><i class="bi bi-check-lg"></i> Inspected</span>
+                  <span><i class="bi bi-check-lg"></i> Docs Confirmed</span>
+                </div>
+                <a href="product.html" class="btn btn-outline-dark btn-sm w-100 mt-3">View Details</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <!-- No results message -->
+        <div class="no-results text-center py-5 d-none" id="noResults">
+          <i class="bi bi-search fs-1 text-muted"></i>
+          <p class="mt-3 text-muted">No vehicles match your current filters. Try adjusting your selection.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <p class="footer-brand"><span class="brand-text">Flingit</span><span class="brand-accent">Autos</span></p>
+          <p class="footer-tagline">Premium foreign used vehicles. Verified. Inspected. Trusted since 2016.</p>
+          <div class="footer-social d-flex gap-3 mt-3">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="footer-heading">Navigate</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="inventory.html">Inventory</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-links">
+            <li><i class="bi bi-geo-alt me-2"></i>Akoka, Yaba, Lagos</li>
+            <li><a href="tel:+2348123456789"><i class="bi bi-telephone me-2"></i>+234 812 345 6789</a></li>
+            <li><a href="mailto:info@flingitautos.com"><i class="bi bi-envelope me-2"></i>info@flingitautos.com</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h3 class="footer-heading">Hours</h3>
+          <ul class="footer-links">
+            <li>Mon – Fri: 8:00 AM – 6:00 PM</li>
+            <li>Saturday: 9:00 AM – 5:00 PM</li>
+            <li>Sunday: By Appointment</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <p class="footer-copy">&copy; 2024 Flingit Autos. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========== Floating WhatsApp ========== -->
+  <a href="https://wa.me/2348123456789?text=Hello%20Flingit%20Autos%2C%20I%27m%20interested%20in%20a%20vehicle." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
